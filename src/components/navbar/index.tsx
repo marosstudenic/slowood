@@ -102,7 +102,7 @@ export default function Navbar() {
 
           {/* Instagram Icon (Desktop) */}
           <div className="hidden md:block">
-            <Link href="https://instagram.com" target="_blank">
+            <Link href="https://www.instagram.com/slowood.sk/" target="_blank">
               <Image src="/icons/insta.png" alt="Incstagram Icon" width={20} height={20} className='h-full aspect-square' />
             </Link>
           </div>
@@ -142,7 +142,7 @@ export default function Navbar() {
                     </Link>
                   ))
                 }
-                <Link href="https://instagram.com" target="_blank">
+                <Link href="https://www.instagram.com/slowood.sk/" target="_blank">
                   <Image src='/icons/insta.png' height={20} width={20} alt='instagram icon' />
                 </Link>
               </nav>
