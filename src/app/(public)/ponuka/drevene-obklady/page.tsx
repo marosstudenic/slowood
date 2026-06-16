@@ -12,7 +12,7 @@ const AltanokPage = () => {
           textChild:
             <div className="space-y-4">
               <p>Drevenými obkladmi môžete do exteriéru aj interiéru vložiť jedinečný charakter a prirodzenú krásu dreva. Drevo vo svojich mnohých podobách dokáže obyčajné steny premeniť na pôsobivé dizajnové prvky, ktoré dodajú priestoru rozmer v podobe hĺbky a nadčasovej elegancie.</p>
-              <p>V SloWood Studio používame pri tvorbe drevených obkladov dreviny a materiály najvyššej kvality a opracúvame ich spôsobom zaručujúcim ich najvyššiu možnú odolnosť a životnosť v kontexte prostredia. Radi si vypočujeme Vaše predstavy a na mieru pre Vás vytvoríme prvok, ktorý citlivo zdôrazní architektúru exteriéru Vášho domu alebo zútulní jeho vnútro.</p>
+              <p>V Slowood Studio používame pri tvorbe drevených obkladov dreviny a materiály najvyššej kvality a opracúvame ich spôsobom zaručujúcim ich najvyššiu možnú odolnosť a životnosť v kontexte prostredia. Radi si vypočujeme Vaše predstavy a na mieru pre Vás vytvoríme prvok, ktorý citlivo zdôrazní architektúru exteriéru Vášho domu alebo zútulní jeho vnútro.</p>
             </div>
         },
 

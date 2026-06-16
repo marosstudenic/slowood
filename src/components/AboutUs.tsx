@@ -11,7 +11,7 @@ export const AboutUs = () => {
                 </div>
                 <div className="w-full space-y-8 gap-4 text-primary-text leading-7 tracking-wide h-full max-md:text-sm max-md:px-6">
                     <p>
-                        V SloWood Studio veríme, že každý kus dreva má svoj príbeh, a že každý príbeh si zaslúži svoj jedinečný výraz. Preto sa snažíme svoju vášeň pre tento ušľachtilý materiál vyprecizovať v každom jednom kúsku, ktorý vytvárame.
+                        V Slowood Studio veríme, že každý kus dreva má svoj príbeh, a že každý príbeh si zaslúži svoj jedinečný výraz. Preto sa snažíme svoju vášeň pre tento ušľachtilý materiál vyprecizovať v každom jednom kúsku, ktorý vytvárame.
                     </p>
                     <p>
                         Príbeh dreva sme začali rozprávať spolu s realizáciami pre našich klientov od roku 2020, pôvodne pod inou značkou a so zameraním predovšetkým na exteriérové realizácie. Túto časť našej DNA neopúšťame, no pridali sme k nej i precíznu tvorbu rôznych solitérnych prvkov, či nábytkov.

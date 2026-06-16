@@ -12,7 +12,7 @@ export const Footer = () => {
         <div>
           <Image src="/logo-white.svg" alt="logo" width={100} height={80} className="pb-4 hidden md:block" />
           <div className="text-sm text-white">
-            <p>SloWood Studio</p>
+            <p>Slowood Studio</p>
             <p>Nad Ostrovom 7a, 841 04
               Karlova Ves, Bratislava
               Slovenská republika</p>

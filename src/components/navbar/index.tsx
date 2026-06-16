@@ -36,6 +36,10 @@ const NAVIGATION = [
     label: 'O NÁS',
   },
   {
+    href: '/blog',
+    label: 'BLOG',
+  },
+  {
     href: '/kontakt',
     label: 'KONTAKT',
   },

@@ -1,8 +1,10 @@
 import { AboutUs } from "@/components/AboutUs";
+import { LatestArticles } from "@/components/LatestArticles";
 import { MainOffer } from "@/components/MainOffer";
 import MotionSlider, { SlideShowItem } from "@/components/MotionSlider";
+import { Products3D } from "@/components/Products3D";
 import { Slowoodplus } from "@/components/Slowoodplus";
-import { Studio } from "@/components/Studio";
+// import { Studio } from "@/components/Studio"; // hidden on homepage for now
 
 const slides: SlideShowItem[] = [
   {
@@ -56,16 +58,27 @@ export default function Home() {
       <div className="mt-16">
         <MainOffer />
       </div>
+
+      <div className="mt-16">
+        <Products3D />
+      </div>
+
       <div className="mt-16">
         <Slowoodplus />
       </div>
 
+      {/* Studio section hidden on the homepage for now.
       <div className="mt-12 max-md:mt-0">
         <Studio />
       </div>
+      */}
 
       <div className="mt-16">
         <AboutUs />
+      </div>
+
+      <div className="mt-16">
+        <LatestArticles />
       </div>
     </>
   );

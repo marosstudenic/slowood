@@ -10,7 +10,7 @@ const AltanokPage = () => {
           title: "ELEGANTNÉ ÚTOČIŠKO VO VAŠEJ ZÁHRADE",
           textChild:
             <div className="space-y-2">
-              <p>Altánok nemusí byť len obyčajnou záhradnou stavbou. V SloWood Studio sa snažíme vytvárať miesta, ktoré zlučujú funkčné využitie exteriéru s pohodlím a dizajnom. </p>
+              <p>Altánok nemusí byť len obyčajnou záhradnou stavbou. V Slowood Studio sa snažíme vytvárať miesta, ktoré zlučujú funkčné využitie exteriéru s pohodlím a dizajnom. </p>
 
               <p> Okrem samotnej ochrany pred slnkom, dažďom, či poryvmi vetra pridávame do rovnice aj estetiku, ktorá dopomôže vytvoreniu nového stredobodu pre chvíle pohody s rodinou či priateľmi. </p>
 
